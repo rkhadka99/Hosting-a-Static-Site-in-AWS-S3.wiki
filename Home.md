@@ -1,11 +1,11 @@
 Welcome to the Hosting-a-Static-Site-in-AWS-S3 wiki!
 
-<h1><a href="https://app.tango.us/app/workflow/7b08a60f-a4e1-4f92-8269-c31a13acf88d?utm_source=magicCopy&utm_medium=magicCopy&utm_campaign=workflow%20export%20links" target='_blank'>[How To Configure S3 Static Website in AWS]
+<h1><a href="https://app.tango.us/app/workflow/7b08a60f-a4e1-4f92-8269-c31a13acf88d?utm_source=magicCopy&utm_medium=magicCopy&utm_campaign=workflow%20export%20links" target='_blank'>How To Configure S3 Static Website in AWS
 </a></h1>
 
 <div><b>Creation Date:</b> October 2, 2023</div>
 <div><b>Created By:</b> Ranjit Khadka</div>
-<div><a href="https://app.tango.us/app/workflow/7b08a60f-a4e1-4f92-8269-c31a13acf88d?utm_source=magicCopy&utm_medium=magicCopy&utm_campaign=workflow%20export%20links" target='_blank'>[View most recent version ](https://app.tango.us/app/workflow/7b08a60f-a4e1-4f92-8269-c31a13acf88d?utm_source=magicCopy&utm_medium=magicCopy&utm_campaign=workflow%20export%20links)</a></div>
+
 <div style="height: 24px">&#8203;</div>
 <hr />
 <div style="height: 24px">&#8203;</div>
